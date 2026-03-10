@@ -1,9 +1,17 @@
 public class Palindromecheckerapp {
     public static void main (String[] args){
+                String str = "madam";
+                String reversed = "";
 
-        System.out.println("Welcome to the Palingdrome Checker Management System");
-        System.out.println("Version: 1.0 ");
-        System.out.println("System initialized successfully");
+                for (int i = str.length() - 1; i >= 0; i--) {
+                    reversed += str.charAt(i);
+                }
 
-    }
-}
+                if (str.equals(reversed)) {
+                    System.out.println("Is it a Palingdrome ? True");
+                } else {
+                    System.out.println("Is it a Palingdrome ? False");
+                }
+            }
+        }
+
